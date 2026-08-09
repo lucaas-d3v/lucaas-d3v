@@ -1,36 +1,37 @@
-### Olá, eu sou o Lucas (~K')
 
-Desenvolvedor backend com foco em Python, e criador da linguagem **Flint** — um compilador escrito em Zig que transpila para C99.
+### Hi, I'm Lucas (~K')
 
-Gosto de entender como as coisas funcionam por dentro: desde a API que processa uma requisição até o compilador que gera o binário que ela roda.
+Systems developer focused on Zig, and language designer — currently working on the rebranding of **Klar**.
+
+I like understanding how things work under the hood: from the compiler that generates the binary to the runtime that executes it.
 
 ---
 
-#### Foco atual
+#### Current focus
 
-- Backend em Python: APIs REST, automação, integração com bancos de dados
-- Linguagem Flint: design de linguagem, parsing, geração de código, runtime
-- Ferramentas CLI e automação de infraestrutura
+- Klar: rebranding and development of a programming language — process documented on YouTube
+- Systems tooling in Zig: CLIs, parsers, compilers, low-level infrastructure
+- Backend in Python: REST APIs, automation, database integration
 
 ---
 
 #### Stack
 
-**Backend:** Python · Flask · REST API · SQL · PostgreSQL · MySQL · SQLite
-**Sistemas:** Zig · C · Compiladores · Programação de baixo nível
-**Ferramentas:** Git · Linux · CLI tooling
+**Systems:** Zig · C · Compilers · Low-level programming  
+**Backend:** Python · Flask · REST API · SQL · PostgreSQL  
+**Tooling:** Git · Linux · CLI tooling
 
 ---
 
-#### Projeto em destaque: Flint
+#### Previous projects
 
-Linguagem de programação compilada, implementada em Zig, que transpila para C99.
+**Flint** — compiled pipeline-oriented language implemented in Zig, transpiling to C99.
 
 - v1.13.0 · 17 releases · 224 commits
-- Inicialização em ~10ms
-- JSON parsing 22x mais rápido que Python em benchmarks
-- APT repository oficial, pacotes .deb, CI/CD
-- Reconhecida pelo GitHub Linguist como linguagem oficial
+- ~10ms startup time
+- JSON parsing 22x faster than Python in benchmarks
+- Official APT repository, .deb packages, CI/CD
+- Recognized by GitHub Linguist as an official language
 
 → [the-flint-lang/flint](https://github.com/the-flint-lang/flint)
 
@@ -38,13 +39,21 @@ Linguagem de programação compilada, implementada em Zig, que transpila para C9
 
 #### Stats
 
+
+
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lucaas-d3v&show_icons=true&theme=catppuccin_mocha&hide_border=true)
+
+
+
+
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lucaas-d3v&layout=compact&theme=catppuccin_mocha&hide_border=true)
 
+
+
 ---
 
-#### Contato
+#### Contact
 
 - LinkedIn: [lucas-paulino-da-silva](https://linkedin.com/in/lucas-paulino-da-silva-a1b55b360)
 - Email: lucas.workps@gmail.com
