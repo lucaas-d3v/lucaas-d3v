@@ -40,14 +40,12 @@ I like understanding how things work under the hood: from the compiler that gene
 #### Stats
 
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lucaas-d3v&show_icons=true&theme=catppuccin_mocha&hide_border=true&cache_seconds=1800)
+![](https://img.shields.io/github/commit-activity/t/lucaas-d3v/flint?label=commits&style=flat-square)
 
 
 
 
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lucaas-d3v&layout=compact&theme=catppuccin_mocha&hide_border=true&cache_seconds=1800)
-
+![](https://img.shields.io/github/languages/top/lucaas-d3v/flint?style=flat-square)
 
 
 ---
