@@ -1,56 +1,42 @@
-
 ### Hi, I'm Lucas (~K')
 
-Systems developer focused on Zig, and language designer — currently working on the rebranding of **Klar**.
+Systems developer focused on Zig and language design. Currently rebuilding **Klar**, a general-purpose language, and documenting the process on YouTube.
 
-I like understanding how things work under the hood: from the compiler that generates the binary to the runtime that executes it.
+I like understanding how things work under the hood, from the compiler that generates the binary to the runtime that executes it.
 
 ---
 
 #### Current focus
 
-- Klar: rebranding and development of a programming language — process documented on YouTube
-- Systems tooling in Zig: CLIs, parsers, compilers, low-level infrastructure
-- Backend in Python: REST APIs, automation, database integration
+- **Klar**: compiler (`klarc`) written in Zig
+- **Systems tooling in Zig**: CLIs, parsers, low-level infrastructure
+- **Backend in Python**: REST APIs, automation, database integration
 
 ---
 
 #### Stack
 
-**Systems:** Zig · C · Compilers · Low-level programming  
-**Backend:** Python · Flask · REST API · SQL · PostgreSQL  
-**Tooling:** Git · Linux · CLI tooling
+**Systems:** Zig · C · Compilers · Linux  
+**Backend:** Python · Flask · REST APIs · PostgreSQL  
+**Tooling:** Git · GitHub Actions · Debian packaging
 
 ---
 
-#### Previous projects
+#### Previous project: Flint
 
-**Flint** — compiled pipeline-oriented language implemented in Zig, transpiling to C99.
+Compiled pipeline-oriented language implemented in Zig, transpiling to C99.
 
 - v1.13.0 · 17 releases · 224 commits
 - ~10ms startup time
 - JSON parsing 22x faster than Python in benchmarks
 - Official APT repository, .deb packages, CI/CD
-- Recognized by GitHub Linguist as an official language
+- VS Code extension
 
 → [the-flint-lang/flint](https://github.com/the-flint-lang/flint)
 
 ---
 
-#### Stats
-
-
-![](https://img.shields.io/github/commit-activity/t/lucaas-d3v/flint?label=commits&style=flat-square)
-
-
-
-
-![](https://img.shields.io/github/languages/top/lucaas-d3v/flint?style=flat-square)
-
-
----
-
 #### Contact
 
-- LinkedIn: [lucas-paulino-da-silva](https://linkedin.com/in/lucas-paulino-da-silva-a1b55b360)
+- LinkedIn: [lucaas-d3v](https://linkedin.com/in/lucaas-d3v)
 - Email: lucas.workps@gmail.com
